@@ -12,7 +12,7 @@ const isLargeScreen = useMediaQuery(theme.breakpoints.up("lg"));
 
 maxWidth: isLargeScreen ? 300 : "100%";
 
-# Array MAP
+# CARD Generic
 
 `<Card
         sx={{
@@ -44,7 +44,7 @@ maxWidth: isLargeScreen ? 300 : "100%";
         </CardContent>
       </Card>`
 
-#Array MAP
+# Array MAP
 `{pacientes.map((paciente) => (
             <Typography>
               {paciente.title}
