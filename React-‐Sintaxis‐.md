@@ -12,7 +12,7 @@ const isLargeScreen = useMediaQuery(theme.breakpoints.up("lg"));
 
 maxWidth: isLargeScreen ? 300 : "100%";
 
-#CardGeneric
+# CardGeneric
 `<Card
         sx={{
           maxWidth: isLargeScreen ? 300 : "100%",
