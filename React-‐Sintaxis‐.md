@@ -42,3 +42,10 @@ maxWidth: isLargeScreen ? 300 : "100%";
           <Typography component="div">Busuqeda</Typography>
         </CardContent>
       </Card>`
+
+#Array MAP
+`{pacientes.map((paciente) => (
+            <Typography>
+              {paciente.title}
+            </Typography>
+          ))}`
