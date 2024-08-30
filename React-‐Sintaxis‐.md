@@ -5,8 +5,8 @@ import Componente from './Componente';
 `<Componente/>`
 # isLargeScreen:
 import { useMediaQuery, useTheme } from "@mui/material";
+`const theme = useTheme();
+const isLargeScreen = useMediaQuery(theme.breakpoints.up("lg"));`
 
-const theme = useTheme();
 
-const isLargeScreen = useMediaQuery(theme.breakpoints.up("lg"));
 maxWidth: isLargeScreen ? 300 : "100%";
