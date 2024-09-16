@@ -50,3 +50,10 @@ maxWidth: isLargeScreen ? 300 : "100%";
               {paciente.title}
             </Typography>
           ))}`
+
+# OnClick
+
+`onClick={(e) => {
+                      setLabelVisible(true);
+                      handleFilterChange(e);
+                    }}`
